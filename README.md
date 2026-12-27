@@ -232,6 +232,70 @@ The project strengthened my understanding of systems engineering, low-level soft
 
 [View my cybersecurity portfolio website](https://thomascyber3.github.io)
 
+
+
+## Supporting Laboratory Evidence
+
+The following original screenshots document the Linux kernel modification, compilation, installation, and runtime verification process.
+
+### 1. Original Linux Kernel Version
+
+Identified the initially running Ubuntu Azure Linux kernel version 6.11.0-1018-azure.
+
+![Original Linux Kernel Version](kernel-original-version.png)
+
+### 2. Kernel Development Dependencies
+
+Verified the installation of required development packages, including fakeroot, LLVM, libncurses-dev, and dwarves.
+
+![Kernel Build Dependencies](kernel-build-dependencies.png)
+
+### 3. Custom System Call Modification
+
+Verified the implementation, declaration, and registration of the custom jarcall system call within the Linux kernel source.
+
+![Custom System Call Modification](kernel-syscall-modification.png)
+
+### 4. Kernel Build Exit Status
+
+The laboratory report documented a successful kernel build with an exit status of zero.
+
+![Kernel Build Exit Status](kernel-build-exit-status.png)
+
+### 5. Generated Debian Packages
+
+Verified the generation of 11 Debian packages associated with the modified Ubuntu Azure Linux kernel.
+
+![Generated Debian Packages](kernel-generated-packages.png)
+
+### 6. Modified Kernel Package Installation
+
+Verified the installation and configuration of the required modified kernel packages using Debian package-management utilities.
+
+![Installed Kernel Packages](kernel-installed-packages.png)
+
+### 7. Kernel Boot File Verification
+
+Confirmed the presence of the modified kernel image, initial RAM filesystem, configuration file, and system map.
+
+![Kernel Boot Files](kernel-boot-files.png)
+
+### 8. GRUB Boot Selection
+
+Verified the one-time GRUB boot selection for the modified Linux kernel.
+
+![GRUB Boot Selection](kernel-grub-boot-selection.png)
+
+### 9. Successful Modified Kernel Runtime Verification
+
+Following the system reboot, the uname -r command confirmed that the virtual machine was running the modified kernel version 6.11.0-697-azure.
+
+![Modified Kernel Runtime Verification](kernel-modified-version.png)
+
+---
+
+These original laboratory screenshots demonstrate successful kernel modification, compilation, package generation, installation, and boot verification. Additional functional testing would be required to verify execution of the custom system call.
+
 ---
 
 This project was completed within an authorized academic laboratory for educational and defensive cybersecurity purposes.
